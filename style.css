@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: aliceblue;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Courier New", Courier, monospace;
+}
+
+.cover {
+  background-color: #fff;
+  border-radius: 15px;
+  max-width: 1200px;
+  width: 100%;
+  padding: 20px 15px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+}
+header h2 {
+  font-size: 32px;
+  font-weight: 900;
+}
+header > nav {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+nav > a {
+  font-size: 16px;
+  font-weight: 900;
+  color: black;
+}
+
+nav > a:hover {
+  color: purple;
+}
+header > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+header button {
+  background-color: rgb(79, 79, 209);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3px;
+  font-size: 18px;
+}
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.texts-con {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.explore-text-con {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.texts-con h3 {
+  color: rgb(157, 75, 228);
+  font-size: 24px;
+  font-weight: 900;
+}
+.texts-con h1 {
+  font-size: 32px;
+  font-weight: 900;
+  color: #000;
+}
+.texts-con p {
+  color: lightgray;
+  font-size: 18px;
+  font-weight: 500;
+}
+.grid-con {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 250px 200px 170px;
+  gap: 10px;
+}
+.kazbegi {
+  grid-column: 1/3;
+  background-color: aqua;
+}
+.batumi {
+  background-color: black;
+}
+.tbilisi {
+  background-color: blue;
+  grid-row: 1/3;
+  grid-column: 3/4;
+}
+.martvili {
+  background-color: blueviolet;
+}
+.ananuri {
+  background-color: chartreuse;
+  grid-column: 1/4;
+}
